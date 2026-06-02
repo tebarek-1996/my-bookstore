@@ -1,0 +1,3327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبتي</title>
+    <link rel="stylesheet" href="images/icon.png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header d-flex align-items-center py-1">
+            <div class="container">
+                <div class="row">
+                    <div class=" col-6 col-md-2 mt-2 col-md-4  d-flex align-items-center">
+                        <a href="">
+                            <img width="100px" src="images/logo.png" alt="logo">
+                        </a>
+                    </div>
+                    <div class=" col-6 col-md-2 mt-2 col-md-4 d-flex align-items-center">
+                        <input type="text" class="form-control py-1" placeholder="اكتب اسم الكتاب للبحث عنه">
+                    </div>
+                    <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample"
+                            class="position-relative">
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span
+                                class="position-absolute top-0 start-30 translate-middle badge rounded-pill bg-success">
+                                3
+                            </span>
+                        </a>
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample"
+                            class="position-relative">
+                            <span>تسجيل الدخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                        <a href="">
+                            <span>المفضلة</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="buttom-header">
+            <nav class="navbar navbar-expand-lg ">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler  menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">تصنيفات الكتب</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الكتب الجديدة</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الأكثر مبيعا</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">العروض و التخفيضات</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel ">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="row row-cols-1 row-min-card">
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/fstk.jpg" alt="img" class="img-fluid w-25">
+                        <p>نظرية الفستق</p>
+                        <div class="btn-group btns-quantity">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/majdolinnnn.jpg" alt="img" class="img-fluid w-25">
+                        <p>ماجدولين</p>
+                        <div class="btn-group btns-quantity">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/fstkk.jpg" alt="img" class="img-fluid w-25">
+                        <p>نظرية الفستق</p>
+                        <div class="btn-group btns-quantity">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images/products/salaatt.jpg" alt="img" class="img-fluid w-25">
+                        <p>فاتتني صلاة</p>
+                        <div class="btn-group btns-quantity">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex flex-column gap-3 ">
+                    <p class="alert alert-success p-3 my-3 text-center">مجموع المنتجات 250$</p>
+                    <button class="btn btn-warning w-100"><a href="cart.html">عرض السلة</a></button>
+                    <button class="btn btn-success w-100"><a href="checkout.html">اتمام الطلب</a></button>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div>
+                    <form>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">اسم المستخدم أو البريد الالكتروني</label>
+                            <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">كلمة المرور</label>
+                            <input type="password" class="form-control" id="password">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">تذكر بياناتي</label>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">تسجيل الدخول</button>
+                    </form>
+                    <div class="alert alert-success my-3 text-center">
+                        <a href="">أنقر هنا في حال نسيت كلمة المرور</a>
+
+                    </div>
+                    <hr>
+                    <div class="text-center mt-5">
+                        <i class="fa-solid fa-user fa-3x"></i>
+                        <p>لا يوجد لديك حساب ؟</p>
+                        <a href="" class="btn btn-warning w-100">انشاء حساب جديد</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- start slider -->
+    <div class="slider mt-4">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 col-md-8">
+                    <div id="main-slider" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#main-slider" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#main-slider" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#main-slider" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner mt-4 ">
+                            <div class="carousel-item active ">
+                                <img class="img-fluid" src="images/slider/gofrann.webp" class="d-block  " alt="img">
+                            </div>
+                            <div class="carousel-item">
+                                <img class="img-fluid" src="images/slider/ahlamm.webp" class="d-block " alt="img">
+                            </div>
+                            
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#main-slider"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#main-slider"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-4 " class="carousel-image">
+                    <img class="img-fluid"  src="images/slider/libraryy.webp" alt="img">
+                    <img class="img-fluid mt-2"  src="images/slider/slider5.jpg" alt="img">
+                    
+                 
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end slider -->
+    <!-- start categories -->
+    <section class="categories">
+        <h2 class="text-center section-title">تصنيفات الكتب</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-2 mt-2">
+                    <a href="category.html">
+                        <div class="card cat overflow-hidden">
+                            <img src="images/categories/novel.jpg" alt="img">
+                        </div>
+                        <h3 class="text-center mt-2 card-title">كتب أدبية</h3>
+                    </a>
+                </div>
+                <div class="col-6 col-md-2 mt-2">
+                    <a href="category.html">
+                        <div class="card cat overflow-hidden ">
+                            <img src="images/categories/selfdevelopment.jpg" alt="img">
+                        </div>
+                        <h3 class="text-center mt-2  card-title">كتب التنمية البشرية</h3>
+                    </a>
+                </div>
+                <div class="col-6 col-md-2 mt-2">
+                    <a href="category.html">
+                        <div class="card cat overflow-hidden ">
+                            <img src="images/categories/kidsreading.jpg" alt="img">
+                        </div>
+                        <h3 class="text-center mt-2  card-title">كتب أطفال</h3>
+                    </a>
+                </div>
+                <div class="col-6 col-md-2 mt-2">
+                    <a href="category.html">
+                        <div class="card cat overflow-hidden ">
+                            <img src="images/categories/kuran.jpg" alt="img">
+                        </div>
+                        <h3 class="text-center mt-2  card-title">كتب دينية</h3>
+                    </a>
+                </div>
+                <div class="col-6 col-md-2 mt-2">
+                    <a href="category.html">
+                        <div class="card cat overflow-hidden ">
+                            <img src="images/categories/cultural.jpg" alt="img">
+                        </div>
+                        <h3 class="text-center mt-2  card-title">كتب علمية وثقافية</h3>
+                    </a>
+                </div>
+                <div class="col-6 col-md-2 mt-2">
+                    <a href="category.html">
+                        <div class="card cat overflow-hidden ">
+                            <img src="images/categories/ceography.jpg" alt="img">
+                        </div>
+                        <h3 class="text-center mt-2  card-title">كتب جغرافية</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end categories -->
+    <!-- start products -->
+    <section class="products">
+        <div class="container-fluid">
+            <div class="btn-group mb-3 filter-button-group" role="group" aria-label="Basic example">
+                <button data-filter="*" type="button" class="btn ">الكل</button>
+                <button data-filter=".Selfdevelopment" type="button" class="btn ">كتب التنمية
+                    البشرية</button>
+                <button data-filter=".dinbooks" type="button" class="btn">كتب دينية</button>
+                <button data-filter=".novel" type="button" class="btn">كتب أدبية</button>
+            </div>
+            <h2 class="text-center section-title">بعض من كتبنا المميزة</h2>
+            <div class="row row-cols-2 row-cols-md-6 all-products">
+                  <div class="col product mb-3 dinbooks ">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#kkuran" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/kkuran.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>رسائل من القرآن</h3>
+                            <p>كتاب رسائل من القرآن يقدم خواطر قصيرة مستوحاة من آيات قرآنية .</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 60$</span>
+                                <span><del>120$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 dinbooks ">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#nnamdi" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/nnamdi.jpg " alt="img">
+                        <div class="product-info">
+                            <h3>لله نمضي</h3>
+                            <p>كتاب لله نمضي يحتوي على خواطر إيمانية قصيرة تحفّز على الثبات .</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 75$</span>
+                                <span><del>100$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                   <div class="col product mb-3 dinbooks">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                          
+                            <a href="#salaatt" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/salaatt.jpg" alt="img">
+                        <div class="product-info">
+                            <h3> فاتتني صلاة</h3>
+                            <p>تأملات تحفيزية للمواظبة على الصلاة بحب.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 120$</span>
+                                <span><del>150$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 dinbooks ">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#nnnabi" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/nnnabi.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>مع النبي ﷺ</h3>
+                            <p>كتاب مع النبي ﷺ يروي مواقف من السيرة .</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 60$</span>
+                                <span><del>120$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 dinbooks">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#sahabba" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/sahabba.jpg" alt="img">
+                        <div class="product-info">
+                            <h3> رسائل من الصحابة</h3>
+                            <p>كتاب يقدم رسائل خيالية من الصحابة فيها حكم.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 120$</span>
+                                <span><del>150$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 dinbooks ">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#resala" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/resala.jpg " alt="img">
+                        <div class="product-info">
+                            <h3>رسائل من النبي ﷺ</h3>
+                            <p>كتاب رسائل من النبي ﷺ يعرض مواقف نبوية تربوية .</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 75$</span>
+                                <span><del>100$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 Selfdevelopment">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#fstk" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/fstk.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>نظرية الفستق</h3>
+                            <p>مقالات قصيرة تساعدك على تطوير التفكير وتحسين حياتك.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+              
+               
+             
+                <div class="col product mb-3 Selfdevelopment ">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#hamka" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/hamka.jpg" alt="img">
+                        <div class="product-info">
+                            <h3> محاط بالحمقى</h3>
+                            <p>كتاب محاط بالحمقى عن فهم الناس والتعامل معهم .</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 Selfdevelopment ">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#tabib" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/tabib.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>فكر كأنك طبيب نفسي</h3>
+                            <p>كتاب فكّر كأنك طبيب نفسي يساعدك تفهم الناس بشكل أبسط.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+           
+    
+                <div class="col product mb-3 Selfdevelopment">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#fstkk" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/fstkk.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>نظرية الفستق</h3>
+                            <p>مقالات قصيرة تساعدك على تطوير التفكير وتحسين حياتك.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+               
+               
+               
+                <div class="col product mb-3 Selfdevelopment">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#nafsi" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/nafsi.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>الهشاشة النفسية</h3>
+                            <p>كتاب الهشاشة النفسية يوضح سبب ضعف الناس أمام الضغوط.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col product mb-3 Selfdevelopment">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#asfar" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/asfar.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>مميز بالأصفر</h3>
+                            <p>مميز بالأصفر كتاب عن اللطف والكرم بأسلوب بسيط وملهم.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                  <div class="col product mb-3 novel">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#amaritaa" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/amaritaa.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>أماريتا</h3>
+                            <p>أماريتا رواية تدور حول قصة حب قوية ومصير مليء بالتحديات.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 novel">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#najib" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/najib.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>ليالي الف ليلة</h3>
+                            <p>ليالي ألف ليلة رواية خيالية عن الصراع مع الظلم والفساد.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 novel">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#yakup" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/yakup.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>واحة يعقوب</h3>
+                            <p>واحة يعقوب رواية عن رحلة روحية للبحث عن السكينة.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                
+                 <div class="col product mb-3 novel">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#majdolinnnn" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/majdolinnnn.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>ماجدولين</h3>
+                            <p>ماجدولين رواية عن حبٍّ قديم ضاع بسبب الكبرياء .</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 novel">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#shabib" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/shabib.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>شآبيب</h3>
+                            <p>رواية تناقش اضطهاد العرب في المهجر وحلم إقامة وطن لهم.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col product mb-3 novel">
+                    <div class="card overflow-hidden product-img">
+                        <div class="quick-icons">
+                            <a href="#haifa" data-bs-toggle="modal"> <i
+                                    class="fa-solid fa-magnifying-glass"></i></a>
+                            <a href=""><i class="fa-regular fa-heart"></i></a>
+                            <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                        </div>
+                        <img src="images/products/haifa.jpg" alt="img">
+                        <div class="product-info">
+                            <h3>عائد إلى حيفا</h3>
+                            <p>عائد إلى حيفا رواية عن فقدان الوطن والصدمة بعد العودة.</p>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="price">
+                                <span>السعر 80$</span>
+                                <span><del>140</del></span>
+                            </div>
+                            <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                السلة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end products -->
+    <!-- start new products -->
+    <section class="new-products">
+        <div class="container-fluid">
+            <h2 class="text-center section-title">أحدث الكتب</h2>
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="col swiper-slide product mb-3 dinbooks">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#salaatt" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/salaatt.jpg" alt="img">
+                            <div class="product-info">
+                                <h3> فاتتني صلاة</h3>
+                                <p>تأملات تحفيزية للمواظبة على الصلاة بحب.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 120$</span>
+                                    <span><del>150$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col swiper-slide product mb-3 dinbooks">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#fstkk" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/fstkk.jpg" alt="img">
+                            <div class="product-info">
+                                <h3> نظرية الفستق</h3>
+                                <p>مقالات قصيرة تساعدك على تطوير التفكير وتحسين حياتك.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 120$</span>
+                                    <span><del>150$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col  swiper-slide  product mb-3 cultural">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#haifa" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/haifa.jpg " alt="img">
+                            <div class="product-info">
+                                <h3>عائد إلى حيفا</h3>
+                                <p>عائد إلى حيفا رواية عن فقدان الوطن والصدمة بعد العودة.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 75$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col swiper-slide  product mb-3 geography ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#majdolinnnn" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/majdolinnnn.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>ماجدولين</h3>
+                                <p>رواية ماجدولين تصور حبًا عذبًا ينكسر بين الوفاء والندم.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col swiper-slide  product mb-3 geography ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#amaritaa" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/amaritaa.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>أماريتا</h3>
+                                <p>أماريتا رواية تدور حول قصة حب قوية ومصير مليء بالتحديات.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col swiper-slide  product mb-3 Selfdevelopment">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#fstk" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/fstk.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>نظرية الفستق</h3>
+                                <p>مقالات قصيرة تساعدك على تطوير التفكير وتحسين حياتك.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="col swiper-slide  product mb-3 Selfdevelopment">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#nafsi" data-bs-toggle="modal"> <i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/nafsi.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>الهشاشة النفسية</h3>
+                                <p>كتاب يوضح سبب ضعف الناس أمام الضغوط.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- If we need pagination -->
+                <!-- <div class="swiper-pagination"></div> -->
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <!-- If we need scrollbar -->
+                <!-- <div class="swiper-scrollbar"></div> -->
+            </div>
+        </div>
+    </section>
+    <!-- end new products -->
+     
+    <div class="modal fade" id="salaatt" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="salaatt"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/salaatt.jpg" alt="img">
+                            <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            
+                            <h1 class="modal-title fs-5 mb-3 mt-3">فاتتني صلاة</h1>
+                            <p class="product-description">
+                                كتاب "فاتتني صلاة" للكاتب إسلام جمال يتناول بأسلوب بسيط ومؤثر أهمية الصلاة وتأثيرها في
+                                حياة الإنسان، مركّزًا على الجانب الروحي والنفسي.
+                                يسرد الكاتب تجارب واقعية ونصائح تساعد القارئ على الانتظام في الصلاة بحب ووعي، لا كعادة
+                                مفروضة فقط
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 120$</span>
+                                <span><del>150$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="kkuran" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="kkuran"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/kkuran.jpg" alt="img">
+                              <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">رسائل من القرآن</h1>
+                            <p class="product-description">
+                         كتاب "رسائل من القرآن" يقدم تأملات بسيطة وملهمة من آيات القرآن.
+يركز على المعاني الروحية والإنسانية التي تمس القلب.
+أسلوبه قريب وسهل، كأن الآيات تخاطب القارئ مباشرة.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="shabib" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="shabib"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/shabib.jpg" alt="img">
+                           <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">رواية شآبيب</h1>
+                            <p class="product-description">رواية عن اضطهاد العرب في المستقبل ، وحلم وطن بديل وسط واقع
+                                بأسلوب ساخر يصوّر أحمد خالد توفيق صراع الهوية والمنفى.</p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="nnamdi" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="nnamdi"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/nnamdi.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">لله نمضي</h1>
+                            <p class="product-description">كتاب "لله نمضي" للشيخ محمود الحسنات هو مجموعة تأملات إيمانية من واقع الحياة اليومية، يسعى لتحويل الأعمال العادية إلى عبادات خالصة لله، اعتمادًا على نية صادقة وقصص واقعية  .
+
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="nnnabi" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="nnnabi"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/nnnabi.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">مع النبي ﷺ</h1>
+                            <p class="product-description">
+            كتاب "مع النبي" لأدهم شرقاوي يجمع مواقف وقصص من سيرة النبي محمد ﷺ بأسلوب قصصي مؤثر.
+يركز على الجوانب الإنسانية في حياة النبي، كرحمته، تواضعه، وعدله.
+الكتاب يقرّب القارئ من شخصية النبي بأسلوب بسيط يمس القلب والعقل.
+                
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="sahabba" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="sahabba"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/sahabba.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">رسائل من الصحابة</h1>
+                            <p class="product-descriptio">
+
+كتاب "رسائل من الصحابة" لأدهم شرقاوي يعرض مواقف من حياة الصحابة على شكل رسائل.
+كل رسالة تحمل حكمة أو درسًا في الإيمان والحياة.
+الأسلوب بسيط وملهم، يربط الماضي بالحاضر.
+
+                            </p>
+                                
+                
+        
+                            
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="resala" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="resala"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/resala.jpg" alt="img">
+                            <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">رسائل من النبي</h1>
+                            <p class="product-description">
+    كتاب "رسائل من النبي" لأدهم شرقاوي يعرض وصايا ومواقف من حياة النبي ﷺ كأنها رسائل موجهة لنا.
+يتناول قضايا إنسانية وإيمانية بلغة قريبة من القلب ومعاني عميقة.
+أسلوبه بسيط ومؤثر، يعيد ربط القارئ بسيرة النبي بطريقة حديثة ومُلهمة .
+                                
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hamka" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="hamka"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/hamka.jpg" alt="img">
+                            <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">محاط بالحمقى</h1>
+                            <p class="product-description">
+                                كتاب "محاط بالحمقى" لتوماس إريكسون يشرح أنماط شخصيات البشر باستخدام أربعة ألوان: الأحمر، الأصفر، الأخضر، والأزرق.
+يساعدك على فهم تصرفات الناس من حولك والتعامل معهم بذكاء ومرونة.
+أسلوبه بسيط وعملي، ويقدم أمثلة من الحياة اليومية لفهم الاختلافات الشخصية.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tabib" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="tabib"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/tabib.jpg" alt="img">
+                            <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">فكر كأنك طبيب نفسي</h1>
+                            <p class="product-description"> 
+        كتاب "فكر كأنك طبيب نفسي" يساعدك على فهم سلوك الناس من حولك بطريقة علمية وبسيطة.
+يعرض أنماط الشخصية وأسباب التصرفات، ويقدم أدوات لتحليل المشاعر واللغة الجسدية.
+أسلوبه عملي وسهل، يجعل القارئ يفكر بعمق كأنه مختص نفسي.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="majdolinnnn" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="majdolinnnn"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/majdolinnnn.jpg" alt="img">
+                      <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">ماجدولين</h1>
+                            <p class="product-description">
+                                كتاب "ماجدولين" هي رواية رومانسية كتبها المنفلوطي بنقلها عن الفرنسية، تحكي قصة حب مؤثرة
+                                بين "ستيفن" و"ماجدولين". تدور الأحداث حول الإخلاص والتضحية والصراع بين الحب والظروف
+                                الاجتماعية. تمتاز بأسلوب أدبي راقٍ ومشاعر إنسانية عميقة.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="nafsi" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="nafsi"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/nafsi.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">الهشاشة النفسية</h1>
+                            <p class="product-description">
+                    كتاب "الهشاشة النفسية" لإسماعيل عرفة يناقش انتشار الحساسية الزائدة والتأثر السريع بين الشباب.
+يحلل الظاهرة من منظور نفسي واجتماعي وديني، ويقترح وسائل للتوازن والصلابة النفسية.
+أسلوبه سهل وواقعي، ويخاطب القارئ بلغة واضحة ومباشرة.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="fstkk" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="fstkk"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/fstkk.jpg" alt="img">
+                           <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">نظرية الفستق</h1>
+                            <p class="product-description">
+                                كتاب "نظرية الفستق" يتناول قصصًا وحكايات بسيطة تحمل معانٍ عميقة عن الحياة والإنسان. يربط
+                                الكاتب بين تفاصيل صغيرة وأفكار كبيرة بطريقة شيقة ومُلهمة. الهدف هو توجيه القارئ لفهم
+                                الحياة من منظور مختلف وبساطة
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="fstk" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="fstk"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/fstk.jpg" alt="img">
+                           <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">نظرية الفستق</h1>
+                            <p class="product-description">
+                                كتاب "نظرية الفستق" يتناول قصصًا وحكايات بسيطة تحمل معانٍ عميقة عن الحياة والإنسان. يربط
+                                الكاتب بين تفاصيل صغيرة وأفكار كبيرة بطريقة شيقة ومُلهمة. الهدف هو توجيه القارئ لفهم
+                                الحياة من منظور مختلف وبساطة
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="asfar" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="asfar"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/asfar.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">مميز بالأصفر</h1>
+                            <p class="product-description">
+                كتاب "مميّز بالأصفر" لإتش. جاكسون براون وروتشيل بنينجتون هو دليل مختصر مليء بنصائح حكيمة وقصص ملهمة حول قيم الحياة اليومية.
+يركّز على مواضيع مثل: الإحسان، والكرم، وتقدير المتع البسيطة، والتفاؤل، والأبوة، بأسلوب عملي وسهل التطبيق  .
+كل نصيحة موجزة تظهر بلون أصفر مميز، مما يجعله رفيقًا يوميًا للإيجابية والاختيار الذكي في الحياة  .
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="amaritaa" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="amaritaa"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/amaritaa.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">أماريتا</h1>
+                            <p class="product-description">
+                        رواية "أماريتا" هي الجزء الثاني من سلسلة "أرض زيكولا"، وفيها تُختطف أسيل إلى مملكة أماريتا.
+يخوض تميم وخالد مغامرات لإنقاذها وسط صراعات وخيانات.
+الرواية تمزج بين الخيال، والتشويق، والمشاعر الإنسانية.
+                
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="najib" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="najib"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/najib.jpg" alt="img">
+                           <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">ليالي ألف ليلة</h1>
+                            <p class="product-description">
+كتاب "ليالي ألف ليلة" لنجيب محفوظ يعيد تخيّل عالم "ألف ليلة وليلة" بأسلوب أدبي حديث.
+يدمج بين السحر والواقع، ويطرح قضايا السلطة، والعدل، والحرية من خلال شخصيات خيالية.
+أسلوبه فلسفي وعميق، يحمل رموزًا تعكس الواقع السياسي والاجتماعي.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="yakup" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="yakup"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/yakup.jpg" alt="img">
+                           <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">واحة يعقوب</h1>
+                            <p class="product-description">
+                                رواية "واحة اليعقوب" لعمرو عبد الحميد تدور في واحة غامضة يُولد أهلها بلا جفون.
+كل من يدخلها يفقد ذاكرته ويخضع لقوانين غريبة.
+الرواية تمزج الغموض بالفلسفة، وتطرح أسئلة عن الهوية والحرية.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="haifa" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="haifa"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/products/haifa.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">عائد إلى حيفا</h1>
+                            <p class="product-description">
+                    رواية "عائد إلى حيفا" لغسان كنفاني تحكي قصة زوجين فلسطينيين يعودان إلى مدينة حيفا بعد نكسة 1948 ليبحثا عن ابنهما المفقود.
+تتناول الرواية مأساة اللاجئين والتهجير، وتعكس الألم والحنين للوطن.
+أسلوبها مؤثر وواقعي، يعبر عن الصراع الفلسطيني بطريقة إنسانية عميقة.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="andlos" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="andlos"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/new-products/andlos.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">التاريخ الأندلسي</h1>
+                            <p class="product-description">
+                                يستعرض كتاب التاريخ الأندلسي مسيرة الأندلس من الفتح الإسلامي حتى السقوط، موضحًا التحولات
+                                السياسية والثقافية التي شهدتها، وأثرها في الحضارة الإسلامية والأوروبية.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="maktabatarih" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="maktabatarih"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/new-products/maktabatarih.jpg" alt="img">
+                            <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">المكتبة التاريخية</h1>
+                            <p class="product-description">
+                                كتاب المكتبة التاريخية لديودوروس هو عمل موسوعي يسرد تاريخ العالم القديم، جامعًا بين
+                                الأساطير والحقائق من حضارات متعددة كاليونانية والمصرية والآشورية
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tabiolom" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="tabiolom"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/new-products/tabiolom.jpg" alt="img">
+                            <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">العلوم الطبية</h1>
+                            <p class="product-description">
+                                يستعرض كتاب قصة العلوم الطبية في الحضارة الإسلامية تطوّر الطب في العالم الإسلامي، مبرزًا
+                                إسهامات العلماء المسلمين في التشريح، والجراحة، والصيدلة، ودورهم في نقل المعرفة الطبية
+                                إلى أوروبا.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="tabiafelsefe" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="tabiafelsefe"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/new-products/tabiafelsefe.jpg" alt="img">
+                              <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">الفلسفة و الطبيعة</h1>
+                            <p class="product-description">
+                                كتاب الفلسفة ومرآة الطبيعة للفيلسوف ريتشارد رورتي هو من أهم كتب الفلسفة الحديثة، ينتقد
+                                فيه النظرة التقليدية للفلسفة باعتبارها "مرآة" تعكس الواقع بدقة، ويطرح بديلاً يرى أن
+                                الفلسفة ليست بحثًا عن الحقيقة المطلقة، بل هي نشاط ثقافي تفسيري يتغير مع الزمن
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="itmananfelsefe" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="itmananfelsefe"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/new-products/itmananfelsefe.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">الطمأنينة الفلسفية</h1>
+                            <p class="product-description">
+                                كتاب الطمأنينة الفلسفية يتناول كيف يمكن للفلسفة أن تساعد الإنسان على تحقيق السلام
+                                الداخلي والراحة النفسية، من خلال فهم الحياة، والتخلص من القلق والخوف، والبحث عن الحكمة
+                                التي تقود إلى السعادة الحقيقية والثبات الذهني.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="felsefetarih" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="felsefetarih"></h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="images/new-products/felsefetarih.jpg" alt="img">
+                             <button class=" modal-button btn w-100"><a href="product.html">اظهار كل التفاصيل</a></button>
+                        </div>
+                        <div class="col">
+                            <h1 class="modal-title fs-5 mb-3 mt-3">تاريخ الفلسفة</h1>
+                            <p class="product-description">
+                                كتاب مختصر تاريخ الفلسفة يقدم نظرة موجزة وشاملة على تطور الفلسفة عبر العصور، بدءًا من
+                                الفلاسفة اليونانيين القدماء مرورًا بالفلسفة الإسلامية، وحتى الفلسفة الحديثة والمعاصرة،
+                                مع التركيز على أهم الأفكار والمفكرين.
+                            </p>
+                            <div class="quick-reviews d-inline-flex">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="stars d-inline-flex ">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 50$</span>
+                                <span><del>100$</del></span>
+                            </div>
+
+                            <div class="btns">
+                                <div class="btn-group btns-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div class="add-btns mt-4 ">
+                                    <button class="btn btn-success">اضافة الى السلة</button>
+                                    <button class="btn btn-success">شراء الأن</button>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <div class="gategory mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="">روايات</a>
+                            </div>
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-twitter"></i>
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">Modal 2</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- start special products -->
+    <div class="container pt-5 product-data">
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" data-bs-toggle="tab" href="#new">كتب حديثة</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#tarih">كتب تاريخية</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#felsefe">كتب فلسفة</a>
+            </li>
+        </ul>
+        <div class="tab-content">
+            <div class=" tab-pane fade mt-5 show active" id="new">
+                <div class="row row-cols-2 row-cols-md-6">
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#tabiolom" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/tabiolom.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>العلوم الطبية</h3>
+                                <p>يوضح الكتاب إسهام المسلمين في تطور الطب ونقل علومه للعالم كله بشكل جيد.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#maktabatarih" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/maktabatarih.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>المكتبة التاريخية</h3>
+                                <p>يسرد الكتاب تاريخ الحضارات القديمة جامعًا بين الأسطورة والواقع في سرد شامل.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#andlos" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/andlos.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>التاريخ الأندلسي</h3>
+                                <p>يروي الكتاب تاريخ الأندلس من الفتح حتى السقوط، ويبرز أثرها في الحضارة الإسلامية.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3  ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#tabiafelsefe" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/tabiafelsefe.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>الفلسفة والطبيعة</h3>
+                                <p>ينتقد الكتاب الفلسفة التقليدية ويطرح رؤية جديدة تعتبر الفلسفة نشاطًا ثقافيًا.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#itmananfelsefe" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/itmananfelsefe.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>الطمأنينة الفلسفية</h3>
+                                <p>يركز الكتاب على دور الفلسفة في تحقيق الطمأنينة الداخلية للإنسان.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3  ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#felsefetarih" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/felsefetarih.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>تاريخ الفلسفة</h3>
+                                <p>يقدم الكتاب لمحة سريعة عن تطور الفلسفة وأبرز فلاسفتها عبر الزمن.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class=" tab-pane fade mt-5" id="tarih">
+                <div class="row row-cols-2 row-cols-md-6">
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#tabiolom" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/tabiolom.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>العلوم الطبية</h3>
+                                <p>يوضح الكتاب إسهام المسلمين في تطور الطب ونقل علومه للعالم بشكل جيد.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3  ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#maktabatarih" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/maktabatarih.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>المكتبة التاريخية</h3>
+                                <p>يسرد الكتاب تاريخ الحضارات القديمة جامعًا بين الأسطورة والواقع في سرد شامل.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#andlos" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/andlos.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>التاريخ الأندلسي</h3>
+                                <p>يروي الكتاب تاريخ الأندلس من الفتح حتى السقوط، ويبرز أثرها في الحضارة الإسلامية.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class=" tab-pane fade mt-5" id="felsefe">
+                <div class="row row-cols-2 row-cols-md-6">
+                    <div class="col product mb-3  ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#tabiafelsefe" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/tabiafelsefe.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>الفلسفة والطبيعة</h3>
+                                <p>ينتقد الكتاب الفلسفة التقليدية ويطرح رؤية جديدة تعتبر الفلسفة نشاطًا ثقافيًا.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col product mb-3 ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#itmananfelsefe" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/itmananfelsefe.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>الطمأنينة الفلسفية</h3>
+                                <p>يركز الكتاب على دور الفلسفة في تحقيق الطمأنينة النفسية والسلام الداخلي للإنسان.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 50$</span>
+                                    <span><del>100$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col product mb-3 geography ">
+                        <div class="card overflow-hidden product-img">
+                            <div class="quick-icons">
+                                <a href="#felsefetarih" data-bs-toggle="modal"> <i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""> <i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/new-products/felsefetarih.jpg" alt="img">
+                            <div class="product-info">
+                                <h3>تاريخ الفلسفة</h3>
+                                <p>يقدم الكتاب لمحة سريعة عن تطور الفلسفة وأبرز فلاسفتها عبر الزمن.</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 60$</span>
+                                    <span><del>120$</del></span>
+                                </div>
+                                <button onclick="alert('تم اضافة المنتج للسلة بنجاح')" class="btn w-100">أضف إلى
+                                    السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- end special products -->
+             <!-- start adds section  -->
+          <section class="ads">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-3 gap-3 flex-md-nowrap m-3">
+                    <div class="col ad position-relative d-flex justify-content-center overflow-hidden p-0">
+                        <div class="overlay"></div>
+                        <img class="img-fluid " src="images/adds/sabah.webp" alt="img ">
+                        <div class="ad-info">
+                            <h3>معجزة الصباح</h3>
+                            <p>العادات ال6 لتغيير حياتك</p>
+                            <button class="btn btn-ads">تسوق الأن</button>
+
+                        </div>
+                    </div>
+                     <div class="col ad position-relative d-flex justify-content-center overflow-hidden p-0">
+                        <div class="overlay"></div>
+                        <img class="img-fluid " src="images/adds/ashrin.webp" alt="img ">
+                        <div class="ad-info">
+                            <h3>متعة أن تكون في العشرين</h3>
+                            <p>استمتع بشبابك وابن أسسا قوية بقية حياتك</p>
+                            <button class="btn btn-ads">تسوق الأن</button>
+
+                        </div>
+                    </div>
+                     <div class="col ad position-relative d-flex justify-content-center overflow-hidden p-0">
+                        <div class="overlay"></div>
+                        <img class="img-fluid " src="images/adds/kalbi.webp" alt="img ">
+                        <div class="ad-info">
+                            <h3>ليطئن قلبي</h3>
+                            <p>البحث عن الطمأنينة في زمن القلق</p>
+                            <button class="btn btn-ads">تسوق الأن</button>
+
+                        </div>
+                    </div>
+                     
+
+                </div>
+
+            </div>
+
+          </section>
+         <!-- end adds section  -->
+        <!-- start weekend product -->
+        <section class="week-product">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                    <div class="col">
+                        <h4 class="mini-title">الخصومات الأسبوعية</h4>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/fstk.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>نظرية الفستق</p>
+                                        <p>30$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/amaritaa.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>أماريتا</p>
+                                        <p>35$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/yakup.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>واحة يعقوب</p>
+                                        <p>40$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <h4 class="mini-title">الخصومات الأسبوعية</h4>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/shabib.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>شآبيب</p>
+                                        <p>45$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/asfar.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>مميز بالأصفر</p>
+                                        <p>50$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/salaatt.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>فاتتني صلاة</p>
+                                        <p>50$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <h4 class="mini-title">الخصومات الأسبوعية</h4>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/majdolinnnn.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>ماجدولين</p>
+                                        <p>50$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/sahabba.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>رسائل من الصحابة</p>
+                                        <p>60$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/new-products/maktabatarih.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>المكتبة التاريخية</p>
+                                        <p>40$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <h4 class="mini-title">الخصومات الأسبوعية</h4>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/new-products/andlos.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>التاريخ الأندلسي</p>
+                                        <p>50$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/new-products/felsefetarih.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>تاريخ الفلسفة</p>
+                                        <p>30$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="mb-2">
+                            <a href="product.html">
+                                <div class="product-sm d-flex align-items-center">
+                                    <img class="img-fluid w-25" src="images/products/fstkk.jpg" alt="img">
+                                    <div class="product-info">
+                                        <p>نظرية الفستق</p>
+                                        <p>40$</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- end weekend product -->
+         <!-- start footer section -->
+          <footer>
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                    <div class="col f1 mb-3">
+                        <img class="w-25" src="images/logo.png" alt="logo">
+                        <p class="text-white">متجر إلكتروني يوفّر كتبًا مميزة لكل الأعمار، مع توصيل سريع وخدمة موثوقة.</p>
+                        <ul class="navbar-nav text-white">
+                            <li><i class="fa-solid fa-location-dot"></i>تركيا ـ أنقرة</li>
+                             <li><i class="fa-solid fa-phone"></i>05543155506</li>
+                              <li><i class="fa-solid fa-envelope"></i>tebarek95@gmail.com</li>
+                        </ul>
+
+                    </div>
+                    <div class="col f2 mb-3">
+                        <h3>أهم  الروابط</h3>
+                        <ul class="navbar-nav">
+                            <li><a href="">الرئيسية</a></li>
+                            <li><a href="">من نحن</a></li>
+                            <li><a href="">اتصل بنا</a></li>
+                            
+                        </ul>
+
+                    </div>
+                       <div class="col f3 mb-3">
+                        <h3>التصنيفات</h3>
+                        <ul class="navbar-nav">
+                            <li><a href="">كتب التنمية البشرية</a></li>
+                            <li><a href="">كتب جغرافية</a></li>
+                            <li><a href="">كتب أدبية</a></li>
+                            <li><a href="">كتب دينية</a></li>
+                            <li><a href="">كتب تاريخية</a></li>
+                            <li><a href="">كتب سياسية</a></li>
+                            <li><a href="">كتب فلسفية</a></li>
+                            <li><a href="">كتب أطفال</a></li>
+                            
+                        </ul>
+
+                    </div>
+                    <div class="col f4 mb-3">
+                        <h3>النشرة البريدية</h3>
+                        <p>لتكن مثقف اختر كتابا .</p>
+                        <form >
+                            <input type="text" placeholder="الرجاء ادخال البريد " class="form-control mb-3">
+                            <button class="btn btn-warning w-100">اشترك الأن</button>
+                        </form>
+        
+
+                    </div>
+
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 mt-3">
+                    <div class="col mb-3">
+                        <img src="images/payments.png" alt="img">
+
+                    </div>
+                    <div class="col d-flex justify-content-end">
+                        <p class="text-white text-center"> جميع الحقوق محفوظة &copy; لمتجر مكتبتي لبيع الكتب 2025  </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+          </footer>
+         <!-- end footer section  -->
+     
+
+
+
+
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <script src="js/bootstrap.js"></script>
+        <script src="js/script.js"></script>
+</body>
+
+</html>
